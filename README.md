@@ -22,21 +22,21 @@ $$
 $$
 
 where
-(p): Number of QAOA layers
+$p$: Number of QAOA layers
 
-(\boldsymbol{\beta}): Mixer parameters
+$\beta$: Mixer parameters
 
-(\boldsymbol{\gamma}): Cost Hamiltonian parameters
+$\gamma$: Cost Hamiltonian parameters
 
-(B): Mixer Hamiltonian = $\sum_{i}(X_i)$
+$B$: Mixer Hamiltonian = $\sum_{i}(X_i)$
 
-(C): Cost Hamiltonian = $\sum_{ij\in E}(-Z_iZ_j)$
+$C$: Cost Hamiltonian = $\sum_{ij\in E}(-Z_iZ_j)$
 
 ### Example circuit for $\beta=2\pi/3$ and $\gamma=\pi$ :
 
 ![qc](./images_for_qaoa_first_principle/qc_exp.png)
 
-#### Initial point: \[0.81069872, 2.2067517 , 0.83830696, 2.15579759, 0.37060699, 2.42068091, 6.1575306 , 2.2453419 , 3.85060091, 6.137845\]
+Initial point: \[0.81069872, 2.2067517 , 0.83830696, 2.15579759, 0.37060699, 2.42068091, 6.1575306 , 2.2453419 , 3.85060091, 6.137845\]
 
 ## Results:
 

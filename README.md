@@ -18,7 +18,7 @@ Implements QAOA for max-cut problem for bipartite graph of 5 nodes from first pr
 
 ## Full QAOA circuit:
 $$
-|\psi{(\mathbb{\beta},\mathbb{\gamma})}> =  e^{-i\beta_p B}e^{-i\gamma_p C}\cdots e^{-i\beta_1 B}e^{-i\gamma_1 C} H^{\otimes n} |0>
+|\psi{(\mathbb{\beta},\mathbb{\gamma})}\rangle =  e^{-i\beta_p B}e^{-i\gamma_p C}\cdots e^{-i\beta_1 B}e^{-i\gamma_1 C} H^{\otimes n} |0\rangle
 $$
 
 where
@@ -40,21 +40,21 @@ where
 
 ## Results:
 
-### Classical Optimizer Result:
+#### Classical Optimizer Result:
 
 ![optimizer_result](./images_for_qaoa_first_principle/optimizer_result.PNG)
 
-#### Optimal theta found: \[1.9700281  2.16222602 1.93119573 2.13315024 0.28178875 2.34779886, 6.12830724 2.2812563  3.58811017 6.10261521\]
+Optimal theta found: \[1.9700281  2.16222602 1.93119573 2.13315024 0.28178875 2.34779886, 6.12830724 2.2812563  3.58811017 6.10261521\]
 
-#### Max-cut energy corresponding to optimal theta: -5.3544921875
+Max-cut energy corresponding to optimal theta: -5.3544921875
 
-### Energies corresponding to counts for QAOA circuit for optimal theta:
+#### Energies corresponding to counts for QAOA circuit for optimal theta:
 
 ![energies](./images_for_qaoa_first_principle/energies_for_optimal_theta.png)
 
-Most of the results we get correspond to good solutions.
+Most of the results we get correspond to good solutions (ideal answer is -6).
 
-### Final colored bipartite graph:
+#### Final colored bipartite graph:
 
 <p align="center">
   <img src="./images_for_qaoa_first_principle/colored_bipartite_graph.png" width="300">
